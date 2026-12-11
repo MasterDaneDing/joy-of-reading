@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'KG Perfect Penmanship';
+  src: url('/fonts/KGPerfectPenmanship.ttf') format('truetype'),
+       url('/fonts/KGPerfectPenmanship.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink: #2e231d;
+  --cream: #fff9ee;
+  --cream-panel: #fff2d6;
+  --sun: #fbbf24;
+  --coral: #e84a3a;
+  --sky: #0284c7;
+  --leaf: #16a34a;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: 'KG Perfect Penmanship', 'Patrick Hand', 'Plus Jakarta Sans', sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+  overflow-x: hidden;
+}
+
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.font-story {
+  font-family: 'KG Perfect Penmanship', 'Patrick Hand', 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-ui {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.storybook-border {
+  border: 3px solid var(--ink);
+}
+
+.storybook-shadow {
+  box-shadow: 0 5px 0 var(--ink);
+}
+
+.storybook-shadow-sm {
+  box-shadow: 0 3px 0 var(--ink);
+}
+
+.storybook-btn {
+  border: 3px solid var(--ink);
+  box-shadow: 0 4px 0 var(--ink);
+  min-height: 48px;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms ease;
+  cursor: pointer;
+}
+
+.storybook-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 var(--ink);
+}
+
+.storybook-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+.storybook-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@keyframes bodyBreathe {
+  0%,
+  100% {
+    transform: scale(1, 1) translateY(0px);
+  }
+  50% {
+    transform: scale(1.022, 0.985) translateY(1.5px);
+  }
+}
+
+@keyframes headBob {
+  0%,
+  100% {
+    transform: rotate(-3deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(3.5deg) translateY(-3px);
+  }
+}
+
+@keyframes idleSway {
+  0%,
+  100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+.anim-breathe {
+  animation: bodyBreathe 2.8s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.anim-head-bob {
+  animation: headBob 2.4s ease-in-out infinite;
+  transform-origin: center 85%;
+}
+
+.anim-idle-sway {
+  animation: idleSway 3.6s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink) #fde68a;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #fde68a;
+  border-radius: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--ink);
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-breathe,
+  .anim-head-bob,
+  .anim-idle-sway {
+    animation: none !important;
+  }
+}
