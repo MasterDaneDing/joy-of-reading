@@ -2,8 +2,8 @@
 
 @font-face {
   font-family: 'KG Perfect Penmanship';
-  src: url('/fonts/KGPerfectPenmanship.ttf') format('truetype'),
-       url('/fonts/KGPerfectPenmanship.otf') format('opentype');
+  src: url('/joy-of-reading/fonts/KGPerfectPenmanship.ttf') format('truetype'),
+       url('/joy-of-reading/fonts/KGPerfectPenmanship.otf') format('opentype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;

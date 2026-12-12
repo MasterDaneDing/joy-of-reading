@@ -106,7 +106,7 @@ export const BuildFacePanel: React.FC<BuildFacePanelProps> = ({
 
   useEffect(() => {
     let alive = true;
-    fetch('/dressup/catalog.json')
+    fetch(`${import.meta.env.BASE_URL}dressup/catalog.json`)
       .then((res) => res.json())
       .then((data: DressPart[]) => {
         if (alive) {

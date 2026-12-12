@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Deployed under https://<user>.github.io/joy-of-reading/ — assets must
+    // resolve relative to that subpath, not to the domain root.
+    base: '/joy-of-reading/',
     plugins: [
       react(),
       tailwindcss(),
