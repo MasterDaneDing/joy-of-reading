@@ -11,7 +11,7 @@ export const THEMED_BODIES: BodyAsset[] = [
   {
     id: 'school-hero',
     name: 'Red Star Tunic',
-    src: '/make-you-bodies/school-hero.png',
+    src: 'make-you-bodies/school-hero.png',
     neckX: 0.5,
     neckY: 0.22,
     headScale: 1.0,
@@ -20,7 +20,7 @@ export const THEMED_BODIES: BodyAsset[] = [
   {
     id: 'sunny-overalls',
     name: 'Sunny Overalls',
-    src: '/make-you-bodies/sunny-overalls.png',
+    src: 'make-you-bodies/sunny-overalls.png',
     neckX: 0.5,
     neckY: 0.22,
     headScale: 1.0,
@@ -29,7 +29,7 @@ export const THEMED_BODIES: BodyAsset[] = [
   {
     id: 'sporty-tracksuit',
     name: 'Sporty Tracksuit',
-    src: '/make-you-bodies/sporty-tracksuit.png',
+    src: 'make-you-bodies/sporty-tracksuit.png',
     neckX: 0.5,
     neckY: 0.22,
     headScale: 1.0,
@@ -38,7 +38,7 @@ export const THEMED_BODIES: BodyAsset[] = [
   {
     id: 'pink-cardigan',
     name: 'Berry Cardigan',
-    src: '/make-you-bodies/pink-cardigan.png',
+    src: 'make-you-bodies/pink-cardigan.png',
     neckX: 0.5,
     neckY: 0.22,
     headScale: 1.0,
@@ -47,7 +47,7 @@ export const THEMED_BODIES: BodyAsset[] = [
   {
     id: 'explorer-vest',
     name: 'Lantau Explorer',
-    src: '/make-you-bodies/explorer-vest.png',
+    src: 'make-you-bodies/explorer-vest.png',
     neckX: 0.5,
     neckY: 0.22,
     headScale: 1.0,
@@ -56,7 +56,7 @@ export const THEMED_BODIES: BodyAsset[] = [
   {
     id: 'rainbow-sweater',
     name: 'Rainbow Sweater',
-    src: '/make-you-bodies/rainbow-sweater.png',
+    src: 'make-you-bodies/rainbow-sweater.png',
     neckX: 0.5,
     neckY: 0.22,
     headScale: 1.0,
@@ -65,7 +65,7 @@ export const THEMED_BODIES: BodyAsset[] = [
   {
     id: 'artist-apron',
     name: 'Artist Apron',
-    src: '/make-you-bodies/artist-apron.png',
+    src: 'make-you-bodies/artist-apron.png',
     neckX: 0.5,
     neckY: 0.22,
     headScale: 1.0,
@@ -74,7 +74,7 @@ export const THEMED_BODIES: BodyAsset[] = [
   {
     id: 'cape-superstar',
     name: 'Sky Superstar',
-    src: '/make-you-bodies/cape-superstar.png',
+    src: 'make-you-bodies/cape-superstar.png',
     neckX: 0.5,
     neckY: 0.22,
     headScale: 1.0,
