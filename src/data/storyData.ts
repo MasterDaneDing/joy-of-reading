@@ -1,7 +1,7 @@
 import { BodyAsset, Emotion, StoryActor, StoryGenre, StoryLocation } from '../types';
 
 function asset(folder: string, file: string): string {
-  return `/story-assets/${encodeURIComponent(folder)}/${encodeURIComponent(file)}`;
+  return `${import.meta.env.BASE_URL}story-assets/${encodeURIComponent(folder)}/${encodeURIComponent(file)}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -167,7 +167,7 @@ export const WARDROBE_BODIES: BodyAsset[] = WARDROBE_NAMES.map((name, idx) => {
   return {
     id: `make-you-${num}`,
     name,
-    src: `/make-you-bodies/${num}.png`,
+    src: `${import.meta.env.BASE_URL}make-you-bodies/${num}.png`,
     neckX: 0.5,
     neckY: 0.05,
     headScale: 1.0,
